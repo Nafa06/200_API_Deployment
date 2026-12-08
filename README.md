@@ -1,12 +1,12 @@
 ## Hasil Tampilan Praktikum
 
-Berikut adalah bukti screenshot Tugas Pertemuan 11 yang sudah berhasil dijalankan di postman:
+Berikut adalah bukti screenshot Tugas Pertemuan 13 yang sudah berhasil dijalankan di postman:
 
-![Tampilan Aplikasi](pic/GET.png)
-![Tampilan Aplikasi](pic/POST_REGISTER.png)
-![Tampilan Aplikasi](pic/POST_LOGIN.png)
-![Tampilan Aplikasi](pic/GET2.png)
-![Tampilan Aplikasi](pic/GET3.png)
-![Tampilan Aplikasi](pic/PUT_NO_TOKEN.png)
-![Tampilan Aplikasi](pic/PUT_WITH_TOKEN.png)
-![Tampilan Aplikasi](pic/DELETE_WITH_TOKEN.png)
+![Tampilan Aplikasi](pic/(1).png)
+![Tampilan Aplikasi](pic/(2).png)
+![Tampilan Aplikasi](pic/(3).png)
+![Tampilan Aplikasi](pic/(4).png)
+![Tampilan Aplikasi](pic/(5).png)
+![Tampilan Aplikasi](pic/(6).png)
+![Tampilan Aplikasi](pic/(7).png)
+![Tampilan Aplikasi](pic/(8).png)
